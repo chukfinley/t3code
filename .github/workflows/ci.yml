@@ -1,10 +1,9 @@
 name: CI
 
 on:
-  pull_request:
-  push:
-    branches:
-      - main
+  # Auto push/PR triggers disabled — upstream bun+blacksmith CI, incompatible
+  # with this pnpm/vp fork. Run manually only.
+  workflow_dispatch:
 
 jobs:
   build:
